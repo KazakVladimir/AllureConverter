@@ -1,0 +1,17 @@
+{
+  "name": "allureconverter",
+  "version": "1.0.0",
+  "description": "Сборка отчета по примеру allure",
+  "main": "generate-report.js",
+  "scripts": {
+     "start": "node generate-report.js",
+     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}
